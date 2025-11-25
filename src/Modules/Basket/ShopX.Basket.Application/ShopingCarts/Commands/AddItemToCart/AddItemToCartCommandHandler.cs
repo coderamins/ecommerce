@@ -8,9 +8,9 @@ namespace ShopX.Basket.Application.ShopingCarts.Commands.AddItemToCart
     public class AddItemToCartCommandHandler : IRequestHandler<AddItemToCartCommand, Unit>
     {
         private readonly IBasketDbContext _db;
-        private readonly ICatalogService _catalog;
+        private readonly ICatalogGrpcService _catalog;
 
-        public AddItemToCartCommandHandler(IBasketDbContext db, ICatalogService catalog)
+        public AddItemToCartCommandHandler(IBasketDbContext db, ICatalogGrpcService catalog)
         {
             _db = db;
             _catalog = catalog;

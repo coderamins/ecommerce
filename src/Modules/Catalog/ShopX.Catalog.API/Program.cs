@@ -11,6 +11,7 @@ using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 using OpenTelemetry.Metrics;
 using Microsoft.AspNetCore.Builder;
+using Shopx.Catalog.Grpc.Protos;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -97,6 +98,8 @@ using (var scope=app.Services.CreateScope())
 
 // --- Map Endpoints
 app.MapCatalogEndpoints();
+
+app.MapGrpcService<CatalogGrpcService>();
 
 // --- Health endpoint ---
 app.MapHealthChecks("/health");

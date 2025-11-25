@@ -4,7 +4,7 @@ using System.Net.Http.Json;
 
 namespace ShopX.Basket.Infrastructure.Services
 {
-    public class CatalogService: ICatalogService
+    public class CatalogService: ICatalogGrpcService
     {
         private readonly HttpClient _httpClient;
 

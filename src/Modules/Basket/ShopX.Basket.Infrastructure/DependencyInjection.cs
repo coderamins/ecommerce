@@ -13,7 +13,7 @@ namespace ShopX.Basket.Infrastructure
             services.AddMediatR(cfg =>
                            cfg.RegisterServicesFromAssembly(Assembly.Load("ShopX.Basket.Application")));
 
-            services.AddHttpClient<ICatalogService, CatalogService>(client =>
+            services.AddHttpClient<ICatalogGrpcService, CatalogService>(client =>
             {
                 client.BaseAddress=new Uri(configuration["Services:BaseUrl"]!);
             });

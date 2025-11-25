@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace ShopX.Basket.Application.Common.Interfaces
 {
-    public interface ICatalogService
+    public interface ICatalogGrpcService
     {
         Task<ProductDto?> GetProductByIdAsync(Guid productId,CancellationToken cancellationToken);
     }
